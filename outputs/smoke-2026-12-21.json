@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "smoke-2026-12-21",
+  "news_date": "2026-12-21",
+  "grid": [
+    "##GREAVES",
+    "########H",
+    "######P#E",
+    "#K#G##U#R",
+    "#EUROSTAR",
+    "#R#O##I#Y",
+    "GREMLINS#",
+    "###I#####",
+    "#WATKINS#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "GREAVES",
+      "clue": "Dart player Beau steals the spotlight and proves she is world-class",
+      "topic": "sports",
+      "source": {
+        "title": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+        "url": "https://www.theguardian.com/sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 9,
+      "answer": "SHERRY",
+      "clue": "Frankie Valli's 1962 debut major hit with the Four Seasons",
+      "topic": "entertainment",
+      "source": {
+        "title": "Under our skin: Frankie Valli’s 10 greatest recordings",
+        "url": "https://www.theguardian.com/music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 7,
+      "answer": "PUTIN",
+      "clue": "Russian leader making capturing the whole eastern region a priority",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Ukraine war briefing: Families urged to flee besieged city during brief Christmas truce",
+        "url": "https://www.theguardian.com/world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 2,
+      "answer": "KERR",
+      "clue": "Chelsea explores possible re-signing of star striker Sam from Gotham FC",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+        "url": "https://www.theguardian.com/football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 4,
+      "answer": "GROMIT",
+      "clue": "Famous animated canine companion celebrated alongside Morph and Feathers McGraw in a BBC special.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: a lovely time celebrating Aardman’s wonderful characters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/21/tv-tonight-a-lovely-time-celebrating-aardmans-wonderful-characters",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "EUROSTAR",
+      "clue": "Cross-channel rail service hit by cyber-attack threatening customer travel details",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+        "url": "https://www.theguardian.com/business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "GREMLINS",
+      "clue": "Unconventional festive movie choice featuring a character named Christmas Jones",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sick of Home Alone and Mariah Carey? Guardian writers share their alternative Christmas favourites",
+        "url": "https://www.theguardian.com/culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins",
+        "published_date": "2026-12-21"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "WATKINS",
+      "clue": "Ollie deals fresh blow to Manchester United by ruling out a league return",
+      "topic": "sports",
+      "source": {
+        "title": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+        "url": "https://www.theguardian.com/football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+        "published_date": "2026-12-21"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "6A",
+          "guess": "EUROSTAR"
+        },
+        {
+          "word": "8A",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 4
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "GREAVES"
+        },
+        {
+          "word": "2D",
+          "guess": "SHERRY"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "GROMIT"
+        },
+        {
+          "word": "6A",
+          "guess": "EUROSTAR"
+        },
+        {
+          "word": "8A",
+          "guess": "WATKINS"
+        },
+        {
+          "word": "7A",
+          "guess": "THEWORLD"
+        },
+        {
+          "word": "7A",
+          "guess": "GREMLINS"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "PUTIN"
+        },
+        {
+          "word": "6A",
+          "guess": "EUROSTAR"
+        },
+        {
+          "word": "4D",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 3
+    }
+  ]
+}

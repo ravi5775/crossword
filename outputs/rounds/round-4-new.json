@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-4-new",
+  "news_date": "2026-12-28",
+  "grid": [
+    "DETENTION",
+    "E#####P##",
+    "B###D#S#C",
+    "U#N#E#W#I",
+    "T#V#F#I#N",
+    "##I#E#C#E",
+    "BEDINGHAM",
+    "##I#C###A",
+    "#BAYER##S"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "DETENTION",
+      "clue": "Israeli court action upholding a Palestinian peace activist's status without trial",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Israeli court upholds detention of Palestinian peace activist without trial",
+        "url": "https://www.theguardian.com/world/2026/dec/28/israel-detention-palestinian-activist-mahdi-tounsi",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "DEBUT",
+      "clue": "First US publication or release for Lucas Schaefer's book",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Slip by Lucas Schaefer review – does this hit US debut pack a punch?",
+        "url": "https://www.theguardian.com/books/2026/dec/28/the-slip-by-lucas-schaefer-review-does-this-hit-us-debut-pack-a-punch",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 7,
+      "answer": "IPSWICH",
+      "clue": "English football club in advanced talks with Carlos Corber&#xE1; over the head coach role",
+      "topic": "sports",
+      "source": {
+        "title": "Ipswich in advanced talks with Carlos Corberán over becoming head coach",
+        "url": "https://www.theguardian.com/football/2026/dec/28/ipswich-carlos-corberan-advanced-talks-head-coach",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 5,
+      "answer": "DEFENCE",
+      "clue": "Arsenal's championship protection effort suffering a recent blow according to David Raya",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "CINEMAS",
+      "clue": "Big screen venues where the film Islands straggled in after premiering in Berlin",
+      "topic": "entertainment",
+      "source": {
+        "title": "The best films of 2026 … you might not have seen",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/best-films-2026-you-might-not-have-seen",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 3,
+      "answer": "NVIDIA",
+      "clue": "Technology firm whose advanced artificial intelligence processors were allegedly smuggled to China",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Singapore charges Megaspeed in case linked to Nvidia AI chip smuggling",
+        "url": "https://www.theguardian.com/technology/2026/dec/28/singapore-charges-megaspeed-case-linked-nvidia-chips-china",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BEDINGHAM",
+      "clue": "Surname of the cricketer whose brilliant 182 left England facing a record run chase",
+      "topic": "sports",
+      "source": {
+        "title": "Bedingham’s brilliant 182 leaves England facing record run chase to beat South Africa",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/south-africa-england-second-test-day-three-match-report-cricket",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "BAYER",
+      "clue": "Pharmaceutical company resuming a scheme to give UK patients early access to cancer drugs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "3D",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "5D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "5D",
+          "guess": "NVIDIA"
+        },
+        {
+          "word": "6A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "2D",
+          "guess": "IPSWICH"
+        },
+        {
+          "word": "3D",
+          "guess": "DEFENCE"
+        },
+        {
+          "word": "4D",
+          "guess": "CINEMAS"
+        },
+        {
+          "word": "1A",
+          "guess": "DETENTION"
+        },
+        {
+          "word": "1D",
+          "guess": "DEBUT"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "7A",
+          "guess": "BAYER"
+        },
+        {
+          "word": "5D",
+          "guess": "MEGSPE"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 1
+    }
+  ]
+}

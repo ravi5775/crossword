@@ -1,0 +1,473 @@
+{
+  "puzzle_id": "round-2",
+  "ab_decision": "rolled_back",
+  "ab_scores": {
+    "proposed_in_round": 1,
+    "tested_in_round": 2,
+    "old_version": 1,
+    "old_loss": 3,
+    "old_mid_dist": 4.5,
+    "old_solves": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "candidate_version": 2,
+    "candidate_loss": 4,
+    "candidate_mid_dist": 5.5,
+    "candidate_solves": {
+      "sports_fan": 7,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 7
+    },
+    "changes_tested": [
+      {
+        "field": "topic_targets.sports",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "The sports_fan gave up because they encountered too many non-sports words in a row. Increasing the target helps prevent early give-up.",
+        "expected_effect": "Increases the probability that the sports_fan hits a 'solved' word before reaching their 3-miss limit.",
+        "applied": true,
+        "signature": "topic_targets.sports|set|4",
+        "applied_value": 4
+      },
+      {
+        "field": "difficulty_by_topic.entertainment",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "The entertainment_fan solved 7/8 words, including all body-only entertainment words, suggesting the current difficulty (3) is too easy for them.",
+        "expected_effect": "Reduces the entertainment_fan's solve count toward the 5-6 range by making their niche topic words slightly harder to guess.",
+        "applied": true,
+        "signature": "difficulty_by_topic.entertainment|set|4",
+        "applied_value": 4
+      }
+    ]
+  },
+  "word_meta": {
+    "1D": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "technology/2026/dec/22/ai-britain-public-finances-2036",
+      "supporting_sentence": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "2D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 6,
+      "article_id": "games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+      "supporting_sentence": "First trailer for The Legend of Zelda movie released",
+      "length": 5,
+      "target_difficulty": 2
+    },
+    "3A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 2,
+      "article_id": "sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+      "supporting_sentence": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "3D": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+      "supporting_sentence": "Midsomer Murders 8.30pm, ITV1",
+      "length": 8,
+      "target_difficulty": 3
+    },
+    "4D": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 8,
+      "article_id": "politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+      "supporting_sentence": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "5A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 9,
+      "article_id": "football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+      "supporting_sentence": "Miles better? The running data that could help Premier League teams go the distance",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "6A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 2,
+      "article_id": "football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+      "supporting_sentence": "England assistant Anthony Barry in talks to become Ipswich manager",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "7A": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+      "supporting_sentence": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+      "length": 7,
+      "target_difficulty": 2
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1D": "solved",
+        "2D": "solved",
+        "3A": "solved",
+        "3D": "passed",
+        "4D": "solved",
+        "5A": "solved",
+        "6A": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1D": "BRITAIN",
+        "2D": "ZELDA",
+        "3A": "MURPHY",
+        "3D": "",
+        "4D": "HMRC",
+        "5A": "DISTANCE",
+        "6A": "MANAGER",
+        "7A": "MURDOKU"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3A",
+            "3D",
+            "4D",
+            "5A",
+            "6A",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "BRITAIN",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3A",
+              "guess": "MURPHY",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "HMRC",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "DISTANCE",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "MANAGER",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "MURDOKU",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "ZELDA",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "EMERGENCY",
+              "confidence": 0.0,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3D"
+          ],
+          "events": [
+            {
+              "word": "3D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1D": "solved",
+        "2D": "passed",
+        "3A": "solved",
+        "3D": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6A": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1D": "BRITAIN",
+        "2D": "",
+        "3A": "MURPHY",
+        "3D": "MIDSOMER",
+        "4D": "HMRC",
+        "5A": "DISTANCE",
+        "6A": "MANAGER",
+        "7A": "MURDOKU"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3A",
+            "3D",
+            "4D",
+            "5A",
+            "6A",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "BRITAIN",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "MIDSOMER",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "HMRC",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3A",
+              "guess": "MURPHY",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "MURDOKU",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "MANAGER",
+              "confidence": 0.85,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "DISTANCE",
+              "confidence": 0.8,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "WILDS",
+              "confidence": 0.0,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "2D"
+          ],
+          "events": [
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1D": "solved",
+        "2D": "solved",
+        "3A": "solved",
+        "3D": "passed",
+        "4D": "solved",
+        "5A": "solved",
+        "6A": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1D": "BRITAIN",
+        "2D": "ZELDA",
+        "3A": "MURPHY",
+        "3D": "",
+        "4D": "HMRC",
+        "5A": "DISTANCE",
+        "6A": "MANAGER",
+        "7A": "MURDOKU"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3A",
+            "3D",
+            "4D",
+            "5A",
+            "6A",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "4D",
+              "guess": "HMRC",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "1D",
+              "guess": "BRITAIN",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "MURDOKU",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3A",
+              "guess": "MURPHY",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "DISTANCE",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "MANAGER",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "ZELDA",
+              "confidence": 0.85,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "MURDOKU",
+              "confidence": 0.8,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3D"
+          ],
+          "events": [
+            {
+              "word": "3D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.162,
+      "expected_loss": 0.635
+    },
+    "entertainment_fan": {
+      "expected_solves": 5.962,
+      "expected_loss": 0.558
+    },
+    "current_affairs_fan": {
+      "expected_solves": 5.533,
+      "expected_loss": 0.483
+    }
+  }
+}

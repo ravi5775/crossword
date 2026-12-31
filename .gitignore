@@ -1,0 +1,25 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Cached news articles and LLM responses (never commit third-party article bodies)
+cache/
+
+# Python artifacts
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Local backups from earlier runs (kept on disk, excluded from git)
+outputs_run1/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

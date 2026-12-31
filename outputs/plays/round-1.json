@@ -1,0 +1,407 @@
+{
+  "puzzle_id": "round-1",
+  "word_meta": {
+    "1A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 10,
+      "article_id": "sport/2026/dec/21/beau-greaves-darts-luke-littler-pdc-world-championship",
+      "supporting_sentence": "Beau Greaves steals the darts spotlight and proves she is world-class, full stop",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "2D": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 3,
+      "article_id": "music/2026/dec/21/under-our-skin-frankie-vallis-10-greatest-recordings",
+      "supporting_sentence": "Sherry (1962) Eight years after he had recorded his debut single, a Johnnie Ray-like ballad called My Mother’s Eyes, Frankie Valli finally scored his first major hit when he hooked up with the writing/production team of Bob Crewe and Bob Gaudio in the Four Seasons.",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "3D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "world/2026/dec/21/ukraine-war-briefing-families-evacuate-sloviansk-christmas-truce",
+      "supporting_sentence": "Vladimir Putin has made a priority of capturing the whole eastern region.",
+      "length": 5,
+      "target_difficulty": 3
+    },
+    "4D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 7,
+      "article_id": "football/2026/dec/21/chelsea-exploring-re-signing-sam-kerr-gotham-fc",
+      "supporting_sentence": "Chelsea exploring possible re-signing of Sam Kerr from Gotham FC in January",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "5D": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "tv-and-radio/2026/dec/21/tv-tonight-a-lovely-time-celebrating-aardmans-wonderful-characters",
+      "supporting_sentence": "Cracking Job Gromit: Aardman at 50 9pm, BBC One Morph! Ginger! Feathers McGraw! Douglas the Lurpak trombonist!",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "6A": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 4,
+      "article_id": "business/2026/dec/21/eurostar-cyber-attack-customer-travel-details-rail-renfe",
+      "supporting_sentence": "Eurostar hit by cyber-attack that may have stolen customer travel details",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "7A": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "culture/2026/dec/21/alternative-christmas-film-tv-and-music-bjork-fantasia-sopranos-gremlins",
+      "supporting_sentence": "All right, all right, perhaps Gremlins is not that festive, but what about a movie where one of the main characters is literally called Christmas Jones?",
+      "length": 8,
+      "target_difficulty": 3
+    },
+    "8A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 6,
+      "article_id": "football/2026/dec/21/ollie-watkins-manchester-united-target-al-hilal-january-transfer-window",
+      "supporting_sentence": "Ollie Watkins deals fresh blow to Manchester United as he rules out Premier League return",
+      "length": 7,
+      "target_difficulty": 2
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 4,
+      "gave_up": true,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "passed",
+        "3D": "passed",
+        "4D": "solved",
+        "5D": "passed",
+        "6A": "solved",
+        "7A": "unreached",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "GREAVES",
+        "2D": "",
+        "3D": "",
+        "4D": "KERR",
+        "5D": "",
+        "6A": "EUROSTAR",
+        "7A": "",
+        "8A": "WATKINS"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5D",
+            "6A",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "GREAVES",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "KERR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "EUROSTAR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "WATKINS",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "2D",
+            "3D",
+            "5D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "3D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "5D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 3,
+          "gave_up": true
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "solved",
+        "3D": "passed",
+        "4D": "solved",
+        "5D": "solved",
+        "6A": "solved",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "GREAVES",
+        "2D": "SHERRY",
+        "3D": "",
+        "4D": "KERR",
+        "5D": "GROMIT",
+        "6A": "EUROSTAR",
+        "7A": "GREMLINS",
+        "8A": "WATKINS"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5D",
+            "6A",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "GREAVES",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "SHERRY",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "KERR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "GROMIT",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "EUROSTAR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "GREMLINS",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "WATKINS",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3D"
+          ],
+          "events": [
+            {
+              "word": "3D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 5,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "passed",
+        "3D": "solved",
+        "4D": "solved",
+        "5D": "passed",
+        "6A": "solved",
+        "7A": "passed",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "GREAVES",
+        "2D": "",
+        "3D": "PUTIN",
+        "4D": "KERR",
+        "5D": "",
+        "6A": "EUROSTAR",
+        "7A": "",
+        "8A": "WATKINS"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5D",
+            "6A",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "GREAVES",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "PUTIN",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "KERR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "EUROSTAR",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "WATKINS",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "2D",
+            "5D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "5D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "7A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 3,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 3.379,
+      "expected_loss": 1.844
+    },
+    "entertainment_fan": {
+      "expected_solves": 3.781,
+      "expected_loss": 1.441
+    },
+    "current_affairs_fan": {
+      "expected_solves": 3.98,
+      "expected_loss": 1.242
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-4",
+  "news_date": "2026-12-28",
+  "grid": [
+    "###BREXIT",
+    "###A#####",
+    "TOKYO##A#",
+    "###E#B#R#",
+    "#MARLINS#",
+    "K####R#E#",
+    "INFANTINO",
+    "K####H#A#",
+    "I######L#"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 4,
+      "answer": "BREXIT",
+      "clue": "Political event a voter supported a decade prior to recent local reflections",
+      "topic": "current_affairs",
+      "source": {
+        "title": "‘Just give him a chance’: Andy Burnham’s constituents on his first months in office",
+        "url": "https://www.theguardian.com/politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 4,
+      "answer": "BAYER",
+      "clue": "Pharmaceutical company bringing back its program for early access to cancer treatments in the UK",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+        "url": "https://www.theguardian.com/business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TOKYO",
+      "clue": "City whose cartoon baseball players feature in Japanese animation enjoyed by British teenagers",
+      "topic": "entertainment",
+      "source": {
+        "title": "Popularity of Japanese anime and manga surges among British teenagers",
+        "url": "https://www.theguardian.com/culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 3,
+      "col": 8,
+      "answer": "ARSENAL",
+      "clue": "Premier League football club suffering a recent setback in its title defense",
+      "topic": "sports",
+      "source": {
+        "title": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+        "url": "https://www.theguardian.com/football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "BIRTH",
+      "clue": "Beginning part of a culture review title detailing hip-hop's origin story",
+      "topic": "entertainment",
+      "source": {
+        "title": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+        "url": "https://www.theguardian.com/books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "MARLINS",
+      "clue": "Baseball team mourning the heartbreaking loss of young pitcher Pedro Montero",
+      "topic": "sports",
+      "source": {
+        "title": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
+        "url": "https://www.theguardian.com/sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 1,
+      "answer": "KIKI",
+      "clue": "First word of a feelgood animated delivery service movie title",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+        "url": "https://www.theguardian.com/film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+        "published_date": "2026-12-28"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "INFANTINO",
+      "clue": "Fifa leader Gianni pledging to detail costs of scrapped enterprise plans",
+      "topic": "sports",
+      "source": {
+        "title": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+        "url": "https://www.theguardian.com/football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+        "published_date": "2026-12-28"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "5A",
+          "guess": "MARLINS"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "1D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRTH"
+        },
+        {
+          "word": "6D",
+          "guess": "KIKI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "2A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "2A",
+          "guess": "TOKYO"
+        },
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRTH"
+        },
+        {
+          "word": "5A",
+          "guess": "MARLINS"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "6D",
+          "guess": "IKIK"
+        },
+        {
+          "word": "6D",
+          "guess": "KIKI"
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "BREXIT"
+        },
+        {
+          "word": "1D",
+          "guess": "BAYER"
+        },
+        {
+          "word": "3D",
+          "guess": "ARSENAL"
+        },
+        {
+          "word": "4D",
+          "guess": "BIRTH"
+        },
+        {
+          "word": "5A",
+          "guess": "MARLINS"
+        },
+        {
+          "word": "6D",
+          "guess": "KIKI"
+        },
+        {
+          "word": "7A",
+          "guess": "INFANTINO"
+        },
+        {
+          "word": "2A",
+          "guess": "TOKYO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    }
+  ]
+}

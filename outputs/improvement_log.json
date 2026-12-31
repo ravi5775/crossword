@@ -1,0 +1,436 @@
+[
+  {
+    "round": 1,
+    "news_date": "2026-12-21",
+    "ab_decision": "baseline",
+    "ab_scores": null,
+    "active_playbook_version": 1,
+    "solves": {
+      "sports_fan": 4,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 5
+    },
+    "predicted_solves": {
+      "sports_fan": 3.379,
+      "entertainment_fan": 3.781,
+      "current_affairs_fan": 3.98
+    },
+    "loss": 2,
+    "persona_losses": {
+      "sports_fan": 1,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 0
+    },
+    "diagnosis": "The sports_fan gave up early (4 solves) due to a cluster of non-sports body words (2D, 3D, 5D) hitting their 3-miss limit, while the entertainment_fan exceeded the target (7 solves) by easily picking up all headline words plus niche entertainment body words.",
+    "proposed_changes": [
+      {
+        "field": "topic_targets.sports",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "The sports_fan gave up because they encountered too many non-sports words in a row. Increasing the target helps prevent early give-up.",
+        "expected_effect": "Increases the probability that the sports_fan hits a 'solved' word before reaching their 3-miss limit.",
+        "applied": true,
+        "signature": "topic_targets.sports|set|4",
+        "applied_value": 4
+      },
+      {
+        "field": "difficulty_by_topic.entertainment",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "The entertainment_fan solved 7/8 words, including all body-only entertainment words, suggesting the current difficulty (3) is too easy for them.",
+        "expected_effect": "Reduces the entertainment_fan's solve count toward the 5-6 range by making their niche topic words slightly harder to guess.",
+        "applied": true,
+        "signature": "difficulty_by_topic.entertainment|set|4",
+        "applied_value": 4
+      }
+    ],
+    "promoted_to_final": false
+  },
+  {
+    "round": 2,
+    "news_date": "2026-12-22",
+    "ab_decision": "rolled_back",
+    "ab_scores": {
+      "proposed_in_round": 1,
+      "tested_in_round": 2,
+      "old_version": 1,
+      "old_loss": 3,
+      "old_mid_dist": 4.5,
+      "old_solves": {
+        "sports_fan": 7,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "candidate_version": 2,
+      "candidate_loss": 4,
+      "candidate_mid_dist": 5.5,
+      "candidate_solves": {
+        "sports_fan": 7,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "changes_tested": [
+        {
+          "field": "topic_targets.sports",
+          "action": "set",
+          "numeric_value": 4.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "The sports_fan gave up because they encountered too many non-sports words in a row. Increasing the target helps prevent early give-up.",
+          "expected_effect": "Increases the probability that the sports_fan hits a 'solved' word before reaching their 3-miss limit.",
+          "applied": true,
+          "signature": "topic_targets.sports|set|4",
+          "applied_value": 4
+        },
+        {
+          "field": "difficulty_by_topic.entertainment",
+          "action": "set",
+          "numeric_value": 4.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "The entertainment_fan solved 7/8 words, including all body-only entertainment words, suggesting the current difficulty (3) is too easy for them.",
+          "expected_effect": "Reduces the entertainment_fan's solve count toward the 5-6 range by making their niche topic words slightly harder to guess.",
+          "applied": true,
+          "signature": "difficulty_by_topic.entertainment|set|4",
+          "applied_value": 4
+        }
+      ]
+    },
+    "active_playbook_version": 1,
+    "solves": {
+      "sports_fan": 7,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "predicted_solves": {
+      "sports_fan": 5.162,
+      "entertainment_fan": 5.962,
+      "current_affairs_fan": 5.533
+    },
+    "loss": 3,
+    "persona_losses": {
+      "sports_fan": 1,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 1
+    },
+    "diagnosis": "All three personas exceeded the target range (7 solved words each), indicating the puzzle was too easy across all topics. High headline visibility (6/8 words) and low difficulty settings for headlines made it trivial for non-specialists to solve cross-topic words.",
+    "proposed_changes": [
+      {
+        "field": "difficulty_by_visibility.headline",
+        "action": "set",
+        "numeric_value": 3.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Headline words (e.g., BRITAIN, HMRC, MANAGER) were solved by all personas regardless of their interest, leading to scores of 7.",
+        "expected_effect": "Increasing headline difficulty to 3 will make cross-topic solving harder, pushing personas back toward the 5-6 range.",
+        "applied": true,
+        "signature": "difficulty_by_visibility.headline|set|3",
+        "applied_value": 3
+      },
+      {
+        "field": "min_headline_answers",
+        "action": "set",
+        "numeric_value": 3.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "With 6 out of 8 words in headlines, the puzzle relies too much on surface-level news that all personas can solve easily.",
+        "expected_effect": "Reducing the headline requirement will force more words into the body text, where solve rates for non-specialists are lower (0.17-0.33).",
+        "applied": true,
+        "signature": "min_headline_answers|set|3",
+        "applied_value": 3
+      }
+    ],
+    "promoted_to_final": false
+  },
+  {
+    "round": 3,
+    "news_date": "2026-12-23",
+    "ab_decision": "rolled_back",
+    "ab_scores": {
+      "proposed_in_round": 2,
+      "tested_in_round": 3,
+      "old_version": 1,
+      "old_loss": 2,
+      "old_mid_dist": 3.5,
+      "old_solves": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 7
+      },
+      "candidate_version": 2,
+      "candidate_loss": 3,
+      "candidate_mid_dist": 4.5,
+      "candidate_solves": {
+        "sports_fan": 6,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "changes_tested": [
+        {
+          "field": "difficulty_by_visibility.headline",
+          "action": "set",
+          "numeric_value": 3.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "Headline words (e.g., BRITAIN, HMRC, MANAGER) were solved by all personas regardless of their interest, leading to scores of 7.",
+          "expected_effect": "Increasing headline difficulty to 3 will make cross-topic solving harder, pushing personas back toward the 5-6 range.",
+          "applied": true,
+          "signature": "difficulty_by_visibility.headline|set|3",
+          "applied_value": 3
+        },
+        {
+          "field": "min_headline_answers",
+          "action": "set",
+          "numeric_value": 3.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "With 6 out of 8 words in headlines, the puzzle relies too much on surface-level news that all personas can solve easily.",
+          "expected_effect": "Reducing the headline requirement will force more words into the body text, where solve rates for non-specialists are lower (0.17-0.33).",
+          "applied": true,
+          "signature": "min_headline_answers|set|3",
+          "applied_value": 3
+        }
+      ]
+    },
+    "active_playbook_version": 1,
+    "solves": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 7
+    },
+    "predicted_solves": {
+      "sports_fan": 5.514,
+      "entertainment_fan": 5.801,
+      "current_affairs_fan": 6.133
+    },
+    "loss": 2,
+    "persona_losses": {
+      "sports_fan": 0,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 1
+    },
+    "diagnosis": "The entertainment_fan and current_affairs_fan both exceeded the target range (7 solves), while the sports_fan hit the upper limit (6 solves). This is primarily due to high headline visibility (6 of 8 words) and high cross-persona solve rates on headline clues, making the puzzle too easy for non-specialists.",
+    "proposed_changes": [
+      {
+        "field": "difficulty_by_topic.current_affairs",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Current affairs clues (BARGAINS, JENSEN) were solved by almost everyone or the specialist easily. Increasing difficulty here helps prevent the current_affairs_fan from over-solving.",
+        "expected_effect": "Should reduce the current_affairs_fan's solve count by making their niche words harder for them and others.",
+        "applied": true,
+        "signature": "difficulty_by_topic.current_affairs|set|4",
+        "applied_value": 4
+      },
+      {
+        "field": "word_selection_notes",
+        "action": "add_rule",
+        "numeric_value": null,
+        "rule_text": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas.",
+        "remove_index": null,
+        "reason": "With 6 of 8 words in the headline, the puzzle was too accessible to all personas. Shifting toward body-only words will utilize the lower solve rates for 'other_body' content.",
+        "expected_effect": "Will lower the overall solve counts for all personas by reducing the number of 'easy' headline-based answers.",
+        "applied": true,
+        "signature": "word_selection_notes|add_rule|prioritize words that appear in the article body but not the headline to increase the challenge for non-specialist personas.",
+        "applied_value": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas."
+      }
+    ],
+    "promoted_to_final": false
+  },
+  {
+    "round": 4,
+    "news_date": "2026-12-28",
+    "ab_decision": "rolled_back",
+    "ab_scores": {
+      "proposed_in_round": 3,
+      "tested_in_round": 4,
+      "old_version": 1,
+      "old_loss": 3,
+      "old_mid_dist": 4.5,
+      "old_solves": {
+        "sports_fan": 6,
+        "entertainment_fan": 7,
+        "current_affairs_fan": 8
+      },
+      "candidate_version": 2,
+      "candidate_loss": 6,
+      "candidate_mid_dist": 7.5,
+      "candidate_solves": {
+        "sports_fan": 5,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 1
+      },
+      "changes_tested": [
+        {
+          "field": "difficulty_by_topic.current_affairs",
+          "action": "set",
+          "numeric_value": 4.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "Current affairs clues (BARGAINS, JENSEN) were solved by almost everyone or the specialist easily. Increasing difficulty here helps prevent the current_affairs_fan from over-solving.",
+          "expected_effect": "Should reduce the current_affairs_fan's solve count by making their niche words harder for them and others.",
+          "applied": true,
+          "signature": "difficulty_by_topic.current_affairs|set|4",
+          "applied_value": 4
+        },
+        {
+          "field": "word_selection_notes",
+          "action": "add_rule",
+          "numeric_value": null,
+          "rule_text": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas.",
+          "remove_index": null,
+          "reason": "With 6 of 8 words in the headline, the puzzle was too accessible to all personas. Shifting toward body-only words will utilize the lower solve rates for 'other_body' content.",
+          "expected_effect": "Will lower the overall solve counts for all personas by reducing the number of 'easy' headline-based answers.",
+          "applied": true,
+          "signature": "word_selection_notes|add_rule|prioritize words that appear in the article body but not the headline to increase the challenge for non-specialist personas.",
+          "applied_value": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas."
+        }
+      ]
+    },
+    "active_playbook_version": 1,
+    "solves": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "predicted_solves": {
+      "sports_fan": 5.671,
+      "entertainment_fan": 6.173,
+      "current_affairs_fan": 6.393
+    },
+    "loss": 3,
+    "persona_losses": {
+      "sports_fan": 0,
+      "entertainment_fan": 1,
+      "current_affairs_fan": 2
+    },
+    "diagnosis": "The puzzle was too easy for the entertainment and current affairs personas, who solved 7 and 8 words respectively. This is primarily because 6 out of 8 words were in headlines, which all personas solve at a very high rate (92-95%) regardless of their specialty. To increase difficulty and bring scores down to the 5-6 range, we need to reduce the reliance on headline-only information.",
+    "proposed_changes": [
+      {
+        "field": "min_headline_answers",
+        "action": "set",
+        "numeric_value": 2.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Current headline density is too high (6/8), making the puzzle trivial for all personas. Reducing the minimum required headline words will force more body-only words.",
+        "expected_effect": "Increases difficulty for non-specialists who have low solve rates (10-25%) for body-only words in other topics.",
+        "applied": true,
+        "signature": "min_headline_answers|set|2",
+        "applied_value": 2
+      },
+      {
+        "field": "word_selection_notes",
+        "action": "add_rule",
+        "numeric_value": null,
+        "rule_text": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+        "remove_index": null,
+        "reason": "The entertainment and current affairs fans are currently solving body words at 80-88% efficiency; low frequency words will challenge them more.",
+        "expected_effect": "Reduces the solve rate for body-only words, helping pull the 7 and 8 scores down toward the target of 6.",
+        "applied": true,
+        "signature": "word_selection_notes|add_rule|increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+        "applied_value": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline."
+      }
+    ],
+    "promoted_to_final": false
+  },
+  {
+    "round": 5,
+    "news_date": "2026-12-29",
+    "ab_decision": "accepted",
+    "ab_scores": {
+      "proposed_in_round": 4,
+      "tested_in_round": 5,
+      "old_version": 1,
+      "old_loss": 6,
+      "old_mid_dist": 7.5,
+      "old_solves": {
+        "sports_fan": 7,
+        "entertainment_fan": 6,
+        "current_affairs_fan": 0
+      },
+      "candidate_version": 2,
+      "candidate_loss": 3,
+      "candidate_mid_dist": 4.5,
+      "candidate_solves": {
+        "sports_fan": 6,
+        "entertainment_fan": 8,
+        "current_affairs_fan": 7
+      },
+      "changes_tested": [
+        {
+          "field": "min_headline_answers",
+          "action": "set",
+          "numeric_value": 2.0,
+          "rule_text": null,
+          "remove_index": null,
+          "reason": "Current headline density is too high (6/8), making the puzzle trivial for all personas. Reducing the minimum required headline words will force more body-only words.",
+          "expected_effect": "Increases difficulty for non-specialists who have low solve rates (10-25%) for body-only words in other topics.",
+          "applied": true,
+          "signature": "min_headline_answers|set|2",
+          "applied_value": 2
+        },
+        {
+          "field": "word_selection_notes",
+          "action": "add_rule",
+          "numeric_value": null,
+          "rule_text": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+          "remove_index": null,
+          "reason": "The entertainment and current affairs fans are currently solving body words at 80-88% efficiency; low frequency words will challenge them more.",
+          "expected_effect": "Reduces the solve rate for body-only words, helping pull the 7 and 8 scores down toward the target of 6.",
+          "applied": true,
+          "signature": "word_selection_notes|add_rule|increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+          "applied_value": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline."
+        }
+      ]
+    },
+    "active_playbook_version": 2,
+    "solves": {
+      "sports_fan": 6,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 7
+    },
+    "predicted_solves": {
+      "sports_fan": 5.752,
+      "entertainment_fan": 6.364,
+      "current_affairs_fan": 6.657
+    },
+    "loss": 3,
+    "persona_losses": {
+      "sports_fan": 0,
+      "entertainment_fan": 2,
+      "current_affairs_fan": 1
+    },
+    "diagnosis": "Entertainment and current affairs personas are over-solving (7-8 words) because headline-based clues for these topics are too accessible to non-specialists, while the sports fan is on target.",
+    "proposed_changes": [
+      {
+        "field": "clue_style_rules",
+        "action": "add_rule",
+        "numeric_value": null,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Headline-based clues (e.g., LEEDS, EVERTON, REED) were solved by all personas regardless of interest, leading to scores of 7 and 8.",
+        "expected_effect": "By removing the direct mention of the primary subject (e.g., 'Football club') in headline clues, non-specialists will find them harder to guess, reducing over-solving.",
+        "applied": false
+      },
+      {
+        "field": "answer_length_min",
+        "action": "set",
+        "numeric_value": 5.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Short 4-letter words like REED and NESO are statistically easier to guess or brute-force even for non-specialists.",
+        "expected_effect": "Increasing the minimum length to 5 will reduce the number of trivial short-word solves that inflate scores for all personas.",
+        "applied": true,
+        "signature": "answer_length_min|set|5",
+        "applied_value": 5
+      }
+    ],
+    "promoted_to_final": true,
+    "untested_post_round_candidate_version": 3
+  }
+]

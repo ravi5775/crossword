@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "round-5",
+  "news_date": "2026-12-29",
+  "grid": [
+    "####LEEDS",
+    "#####V###",
+    "#DIBLEY##",
+    "#####R###",
+    "BRIGHTON#",
+    "#E###O##N",
+    "#ELSINORE",
+    "#D######S",
+    "##SOPRANO"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 5,
+      "answer": "LEEDS",
+      "clue": "Football club that marched up to fourth after crushing Hull's unbeaten home run.",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 6,
+      "answer": "EVERTON",
+      "clue": "Improved football club that forced Manchester City to drop two points.",
+      "topic": "sports",
+      "source": {
+        "title": "Manchester City drop Donnarumma then two points at improved Everton",
+        "url": "https://www.theguardian.com/football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 2,
+      "answer": "DIBLEY",
+      "clue": "Fictional village associated with writer Paul Mayhew-Archer.",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "BRIGHTON",
+      "clue": "Premier League football club that earned a point at Tottenham thanks to Kostoulas.",
+      "topic": "sports",
+      "source": {
+        "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+        "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "REED",
+      "clue": "Surname of the recruitment firm boss who said UK jobs are being devoured by AI.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 6,
+      "col": 9,
+      "answer": "NESO",
+      "clue": "Acronym for Great Britain's grid operator that faced deepening scrutiny over electricity balancing costs.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Great Britain’s grid operator to spend almost £5bn to keep lights on in 2026",
+        "url": "https://www.theguardian.com/business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 2,
+      "answer": "ELSINORE",
+      "clue": "Place name associated with an invented reconciliation between Ian Charleson and Derek Jarman.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+        "url": "https://www.theguardian.com/film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 3,
+      "answer": "SOPRANO",
+      "clue": "Vocal range describing Leontyne Price, who changed the world.",
+      "topic": "entertainment",
+      "source": {
+        "title": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+        "url": "https://www.theguardian.com/music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "4A",
+          "guess": "BRIGHTON"
+        },
+        {
+          "word": "5D",
+          "guess": "REED"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "6D",
+          "guess": "NESO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "3A",
+          "guess": "DIBLEY"
+        },
+        {
+          "word": "4A",
+          "guess": "BRIGHTON"
+        },
+        {
+          "word": "5D",
+          "guess": "REED"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "8A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "6D",
+          "guess": "ESEC"
+        },
+        {
+          "word": "6D",
+          "guess": "NESO"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "2D",
+          "guess": "EVERTON"
+        },
+        {
+          "word": "4A",
+          "guess": "BRIGHTON"
+        },
+        {
+          "word": "5D",
+          "guess": "REED"
+        },
+        {
+          "word": "6D",
+          "guess": "NESO"
+        },
+        {
+          "word": "7A",
+          "guess": "ELSINORE"
+        },
+        {
+          "word": "8A",
+          "guess": "SOPRANO"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

@@ -1,0 +1,480 @@
+{
+  "puzzle_id": "round-5",
+  "ab_decision": "accepted",
+  "ab_scores": {
+    "proposed_in_round": 4,
+    "tested_in_round": 5,
+    "old_version": 1,
+    "old_loss": 6,
+    "old_mid_dist": 7.5,
+    "old_solves": {
+      "sports_fan": 7,
+      "entertainment_fan": 6,
+      "current_affairs_fan": 0
+    },
+    "candidate_version": 2,
+    "candidate_loss": 3,
+    "candidate_mid_dist": 4.5,
+    "candidate_solves": {
+      "sports_fan": 6,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 7
+    },
+    "changes_tested": [
+      {
+        "field": "min_headline_answers",
+        "action": "set",
+        "numeric_value": 2.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Current headline density is too high (6/8), making the puzzle trivial for all personas. Reducing the minimum required headline words will force more body-only words.",
+        "expected_effect": "Increases difficulty for non-specialists who have low solve rates (10-25%) for body-only words in other topics.",
+        "applied": true,
+        "signature": "min_headline_answers|set|2",
+        "applied_value": 2
+      },
+      {
+        "field": "word_selection_notes",
+        "action": "add_rule",
+        "numeric_value": null,
+        "rule_text": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+        "remove_index": null,
+        "reason": "The entertainment and current affairs fans are currently solving body words at 80-88% efficiency; low frequency words will challenge them more.",
+        "expected_effect": "Reduces the solve rate for body-only words, helping pull the 7 and 8 scores down toward the target of 6.",
+        "applied": true,
+        "signature": "word_selection_notes|add_rule|increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline.",
+        "applied_value": "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline."
+      }
+    ]
+  },
+  "word_meta": {
+    "1A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 10,
+      "article_id": "football/2026/dec/29/hull-leeds-premier-league-match-report",
+      "supporting_sentence": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+      "length": 5,
+      "target_difficulty": 2
+    },
+    "2D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 16,
+      "article_id": "football/2026/dec/29/everton-manchester-city-premire-league-match-report",
+      "supporting_sentence": "Manchester City drop Donnarumma then two points at improved Everton",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "3A": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+      "supporting_sentence": "Written by The Vicar of Dibley’s Paul Mayhew-Archer, who lives with the condition, it follows quiet teacher Tony, who meets extroverted Emma “with the tremor” at the hospital moments after both are told they have “five good years” left.",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "4A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+      "supporting_sentence": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "5D": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+      "supporting_sentence": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "6D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 10,
+      "article_id": "business/2026/dec/29/great-britain-energy-operator-neso-spend-5bn-rebalance-grid",
+      "supporting_sentence": "Figures from the National Energy System Operator (Neso), which has faced deepening scrutiny this year, show that grid bottlenecks and soaring gas prices pushed the cost of balancing the country’s electricity system to fresh highs in 2026.",
+      "length": 4,
+      "target_difficulty": 3
+    },
+    "7A": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 13,
+      "article_id": "film/2026/dec/29/elsinore-biopics-derek-jarman-hiv",
+      "supporting_sentence": "Elsinore’s invented reconciliation between Ian Charleson and Derek Jarman is an abuse of artistic licence",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "8A": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 2,
+      "article_id": "music/2026/dec/29/leontyne-price-at-100-the-spellbinding-soprano-who-changed-the-world",
+      "supporting_sentence": "The spellbinding soprano who changed the world: Leontyne Price at 100",
+      "length": 7,
+      "target_difficulty": 2
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 6,
+      "gave_up": false,
+      "turns_used": 4,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "solved",
+        "3A": "passed",
+        "4A": "solved",
+        "5D": "solved",
+        "6D": "solved",
+        "7A": "solved",
+        "8A": "passed"
+      },
+      "last_guesses": {
+        "1A": "LEEDS",
+        "2D": "EVERTON",
+        "3A": "",
+        "4A": "BRIGHTON",
+        "5D": "REED",
+        "6D": "NESO",
+        "7A": "ELSINORE",
+        "8A": ""
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3A",
+            "4A",
+            "5D",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "LEEDS",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "EVERTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4A",
+              "guess": "BRIGHTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "REED",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "ELSINORE",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3A",
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "6D",
+              "guess": "NESO",
+              "confidence": 0.95,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 3,
+          "eligible": [
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "8A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 4,
+          "eligible": [],
+          "events": [
+            {
+              "word": "3A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 8,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "solved",
+        "3A": "solved",
+        "4A": "solved",
+        "5D": "solved",
+        "6D": "solved",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "LEEDS",
+        "2D": "EVERTON",
+        "3A": "DIBLEY",
+        "4A": "BRIGHTON",
+        "5D": "REED",
+        "6D": "NESO",
+        "7A": "ELSINORE",
+        "8A": "SOPRANO"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3A",
+            "4A",
+            "5D",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "LEEDS",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "EVERTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "3A",
+              "guess": "DIBLEY",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4A",
+              "guess": "BRIGHTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "REED",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "ELSINORE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "SOPRANO",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "ESEC",
+              "confidence": 0.0,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "6D",
+              "guess": "NESO",
+              "confidence": 0.8,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "solved",
+        "3A": "passed",
+        "4A": "solved",
+        "5D": "solved",
+        "6D": "solved",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "LEEDS",
+        "2D": "EVERTON",
+        "3A": "",
+        "4A": "BRIGHTON",
+        "5D": "REED",
+        "6D": "NESO",
+        "7A": "ELSINORE",
+        "8A": "SOPRANO"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3A",
+            "4A",
+            "5D",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "LEEDS",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "EVERTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4A",
+              "guess": "BRIGHTON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "REED",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "NESO",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "ELSINORE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "SOPRANO",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3A"
+          ],
+          "events": [
+            {
+              "word": "3A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.752,
+      "expected_loss": 0.194
+    },
+    "entertainment_fan": {
+      "expected_solves": 6.364,
+      "expected_loss": 0.588
+    },
+    "current_affairs_fan": {
+      "expected_solves": 6.657,
+      "expected_loss": 0.765
+    }
+  }
+}

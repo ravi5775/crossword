@@ -1,0 +1,103 @@
+{
+  "version": 2,
+  "topic_targets": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 2
+  },
+  "min_per_topic": 2,
+  "max_per_topic": 4,
+  "min_headline_answers": 2,
+  "max_words_per_article": 1,
+  "answer_length_min": 4,
+  "answer_length_max": 9,
+  "min_body_frequency": 1,
+  "prefer_proper_nouns_ratio": 0.4,
+  "difficulty_by_topic": {
+    "sports": 3,
+    "entertainment": 3,
+    "current_affairs": 3
+  },
+  "difficulty_by_visibility": {
+    "headline": 2,
+    "body_only": 3
+  },
+  "beam_width": 200,
+  "clue_style_rules": [
+    "Write crisp, fair crossword clues (6 to 16 words) grounded directly in the supporting sentence.",
+    "When an answer appears in the article headline, clue the headline fact so headline-only readers have a fair shot.",
+    "Avoid obscure trivia, cryptic wordplay, or puns unless explicitly supported by the news fact."
+  ],
+  "word_selection_notes": [
+    "Prefer concrete, recognizable single words (names, places, roles, events, or key nouns) with common vowels.",
+    "Avoid abbreviations, hyphenated phrases, or ambiguous generic words like 'SAID' or 'TIME'.",
+    "Increase difficulty by selecting words that appear only once or twice in the article body (low frequency) when not in the headline."
+  ],
+  "solve_estimates": {
+    "sports_fan": {
+      "own_headline": {
+        "wins": 16,
+        "total": 17
+      },
+      "own_body": {
+        "wins": 1,
+        "total": 2
+      },
+      "other_headline": {
+        "wins": 14,
+        "total": 16
+      },
+      "other_body": {
+        "wins": 2,
+        "total": 12
+      }
+    },
+    "entertainment_fan": {
+      "own_headline": {
+        "wins": 8,
+        "total": 10
+      },
+      "own_body": {
+        "wins": 8,
+        "total": 9
+      },
+      "other_headline": {
+        "wins": 22,
+        "total": 23
+      },
+      "other_body": {
+        "wins": 2,
+        "total": 6
+      }
+    },
+    "current_affairs_fan": {
+      "own_headline": {
+        "wins": 7,
+        "total": 8
+      },
+      "own_body": {
+        "wins": 5,
+        "total": 6
+      },
+      "other_headline": {
+        "wins": 24,
+        "total": 25
+      },
+      "other_body": {
+        "wins": 2,
+        "total": 9
+      }
+    }
+  },
+  "persona_failure_notes": {
+    "sports_fan": [
+      "Perfect score of 6. Solved all sports and headline words, but correctly passed on non-specialty body words like BREXIT."
+    ],
+    "entertainment_fan": [
+      "Over-solved (7/8). High headline density (6/8) allowed this persona to solve almost everything despite specialty limits."
+    ],
+    "current_affairs_fan": [
+      "Over-solved (8/8). With 6 headline words and a high miss limit, this persona cleared the entire board easily."
+    ]
+  }
+}

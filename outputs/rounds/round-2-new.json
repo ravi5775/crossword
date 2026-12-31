@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-2-new",
+  "news_date": "2026-12-22",
+  "grid": [
+    "####B####",
+    "Z#MURPHY#",
+    "E#I#I#M##",
+    "L#D#T#R##",
+    "DISTANCE#",
+    "A#O#I####",
+    "##MANAGER",
+    "##E######",
+    "MURDOKU##"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "BRITAIN",
+      "clue": "Nation facing a potential £110bn AI hole in its public finances by 2036",
+      "topic": "current_affairs",
+      "source": {
+        "title": "AI could ‘blow £110bn hole’ in Britain’s public finances by 2036, impact study shows",
+        "url": "https://www.theguardian.com/technology/2026/dec/22/ai-britain-public-finances-2036",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 1,
+      "answer": "ZELDA",
+      "clue": "Title of the legendary video game franchise getting its first movie trailer",
+      "topic": "entertainment",
+      "source": {
+        "title": "First trailer for The Legend of Zelda movie released",
+        "url": "https://www.theguardian.com/games/2026/dec/22/first-trailer-for-the-legend-of-zelda-movie-released",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 2,
+      "col": 3,
+      "answer": "MURPHY",
+      "clue": "Surname of the Australian cricketer favored over Lyon for the Boxing Day Test",
+      "topic": "sports",
+      "source": {
+        "title": "Australia call up Sam Konstas with Lyon overlooked again in favour of Murphy for Boxing Day Test",
+        "url": "https://www.theguardian.com/sport/2026/dec/22/australia-cricket-sam-konstas-boxing-day-test-squad-todd-murphy",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 3,
+      "answer": "MIDSOMER",
+      "clue": "First word of the TV murder mystery broadcast on ITV1 at 8.30pm",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Oliver Savell is fantastic as teenage diarist Adrian Mole",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/22/tv-tonight-oliver-savell-is-fantastic-as-teenage-diarist-adrian-mole",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "HMRC",
+      "clue": "Tax authority that failed to tell 8.5m taxpayers that hackers stole their data",
+      "topic": "current_affairs",
+      "source": {
+        "title": "HMRC failed to tell 8.5m taxpayers that hackers stole their data",
+        "url": "https://www.theguardian.com/politics/2026/dec/22/hmrc-taxpayers-hack-stole-data-tax-office",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "DISTANCE",
+      "clue": "Goal for Premier League teams using running data to go the extra length",
+      "topic": "sports",
+      "source": {
+        "title": "Miles better? The running data that could help Premier League teams go the distance",
+        "url": "https://www.theguardian.com/football/2026/dec/22/miles-better-the-running-data-that-could-help-premier-league-teams-go-the-distance",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 7,
+      "col": 3,
+      "answer": "MANAGER",
+      "clue": "Role that England assistant Anthony Barry was in talks to become at Ipswich",
+      "topic": "sports",
+      "source": {
+        "title": "England assistant Anthony Barry in talks to become Ipswich manager",
+        "url": "https://www.theguardian.com/football/2026/dec/22/ipswich-england-assistant-anthony-barry-new-manager",
+        "published_date": "2026-12-22"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "MURDOKU",
+      "clue": "Top-selling festive UK Christmas bestseller puzzle book title",
+      "topic": "entertainment",
+      "source": {
+        "title": "Puzzle book Murdoku is UK Christmas No 1 bestseller",
+        "url": "https://www.theguardian.com/books/2026/dec/22/puzzle-book-murdoku-is-uk-christmas-no-1-bestseller",
+        "published_date": "2026-12-22"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELDA"
+        },
+        {
+          "word": "3A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "4D",
+          "guess": "HMRC"
+        },
+        {
+          "word": "5A",
+          "guess": "DISTANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "MANAGER"
+        },
+        {
+          "word": "7A",
+          "guess": "MURDOKU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELDA"
+        },
+        {
+          "word": "3A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "3D",
+          "guess": "MIDSOMER"
+        },
+        {
+          "word": "4D",
+          "guess": "HMRC"
+        },
+        {
+          "word": "5A",
+          "guess": "DISTANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "MANAGER"
+        },
+        {
+          "word": "7A",
+          "guess": "MURDOKU"
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 8
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "BRITAIN"
+        },
+        {
+          "word": "2D",
+          "guess": "ZELDA"
+        },
+        {
+          "word": "3A",
+          "guess": "MURPHY"
+        },
+        {
+          "word": "4D",
+          "guess": "HMRC"
+        },
+        {
+          "word": "5A",
+          "guess": "DISTANCE"
+        },
+        {
+          "word": "6A",
+          "guess": "MANAGER"
+        },
+        {
+          "word": "7A",
+          "guess": "MURDOKU"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

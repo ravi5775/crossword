@@ -1,0 +1,248 @@
+{
+  "puzzle_id": "round-3",
+  "news_date": "2026-12-23",
+  "grid": [
+    "#M#######",
+    "EASTWOOD#",
+    "#R#E#####",
+    "KERR#M#J#",
+    "#S#R#A#E#",
+    "#C#I#R#N#",
+    "BARGAINS#",
+    "###A#O#E#",
+    "HOULT##N#"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "MARESCA",
+      "clue": "Surname of the Manchester City manager who has no regrets over Trafford's sale",
+      "topic": "sports",
+      "source": {
+        "title": "Maresca has no regrets over Trafford sale despite Donnarumma’s ‘mistakes’",
+        "url": "https://www.theguardian.com/football/2026/dec/23/enzo-maresca-manchester-city-james-trafford-leeds-gianluigi-donnarumma",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "2A",
+      "direction": "across",
+      "row": 2,
+      "col": 1,
+      "answer": "EASTWOOD",
+      "clue": "Surname of the iconic actor whose reinvention of the western was his finest achievement",
+      "topic": "entertainment",
+      "source": {
+        "title": "A new kind of hero: Clint Eastwood’s reinvention of the western was his finest achievement",
+        "url": "https://www.theguardian.com/film/2026/dec/23/clint-eastwood-westerns-modern-age-christopher-frayling",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "TERRIGAL",
+      "clue": "Australian coastal suburb featured in Boy Soda's end of year journey to Tokyo",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I feel like a walking miracle’: from Terrigal to Tokyo, Boy Soda closes out the year on a high",
+        "url": "https://www.theguardian.com/music/2026/dec/24/i-feel-like-a-walking-miracle-from-terrigal-to-tokyo-boy-soda-closes-out-the-year-on-a-high",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 4,
+      "col": 1,
+      "answer": "KERR",
+      "clue": "Surname of the star striker Chelsea decided was the best option to replace herself",
+      "topic": "sports",
+      "source": {
+        "title": "Chelsea decide the best option to replace Sam Kerr … is to sign Sam Kerr",
+        "url": "https://www.theguardian.com/football/2026/dec/23/chelsea-women-sam-kerr-re-signs-gotham-fc-womens-super-league",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 4,
+      "col": 6,
+      "answer": "MARIO",
+      "clue": "Name of one of the wacky Brooklyn Italian plumbers in a video game film",
+      "topic": "entertainment",
+      "source": {
+        "title": "Christmas turkeys: the 11 worst films released in 2026",
+        "url": "https://www.theguardian.com/film/2026/dec/23/christmas-turkeys-the-10-worst-films-released-in-2026",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 4,
+      "col": 8,
+      "answer": "JENSEN",
+      "clue": "First name of the Nvidia CEO whose affair sparked new US export controls",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cancelled Nvidia orders spark glut in secondhand AI chip market",
+        "url": "https://www.theguardian.com/technology/2026/dec/23/cancelled-nvidia-orders-spark-glut-in-secondhand-ai-chip-market",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 1,
+      "answer": "BARGAINS",
+      "clue": "Second word of the retail chain that paid out a near sixty million pound dividend",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Home Bargains pays out near £60m dividend to one of Britain’s richest families",
+        "url": "https://www.theguardian.com/business/2026/dec/23/home-bargains-morris-divdend-payout-retail",
+        "published_date": "2026-12-23"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "HOULT",
+      "clue": "Surname of the former goalkeeper and hero of West Brom's great escape who died at 54",
+      "topic": "sports",
+      "source": {
+        "title": "Russell Hoult, goalkeeper and hero of West Brom’s ‘great escape’, dies aged 54",
+        "url": "https://www.theguardian.com/football/2026/dec/23/russell-hoult-west-brom-goalkeeper-dies-aged-54",
+        "published_date": "2026-12-23"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "2A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "TERRIGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "7A",
+          "guess": "BARGAINS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "2A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "TERRIGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "5D",
+          "guess": "MARIO"
+        },
+        {
+          "word": "7A",
+          "guess": "BARGAINS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "MARESCA"
+        },
+        {
+          "word": "2A",
+          "guess": "EASTWOOD"
+        },
+        {
+          "word": "3D",
+          "guess": "TERRIGAL"
+        },
+        {
+          "word": "4A",
+          "guess": "KERR"
+        },
+        {
+          "word": "6D",
+          "guess": "JENSEN"
+        },
+        {
+          "word": "7A",
+          "guess": "BARGAINS"
+        },
+        {
+          "word": "8A",
+          "guess": "HOULT"
+        },
+        {
+          "word": "5D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

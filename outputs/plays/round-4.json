@@ -1,0 +1,454 @@
+{
+  "puzzle_id": "round-4",
+  "ab_decision": "rolled_back",
+  "ab_scores": {
+    "proposed_in_round": 3,
+    "tested_in_round": 4,
+    "old_version": 1,
+    "old_loss": 3,
+    "old_mid_dist": 4.5,
+    "old_solves": {
+      "sports_fan": 6,
+      "entertainment_fan": 7,
+      "current_affairs_fan": 8
+    },
+    "candidate_version": 2,
+    "candidate_loss": 6,
+    "candidate_mid_dist": 7.5,
+    "candidate_solves": {
+      "sports_fan": 5,
+      "entertainment_fan": 8,
+      "current_affairs_fan": 1
+    },
+    "changes_tested": [
+      {
+        "field": "difficulty_by_topic.current_affairs",
+        "action": "set",
+        "numeric_value": 4.0,
+        "rule_text": null,
+        "remove_index": null,
+        "reason": "Current affairs clues (BARGAINS, JENSEN) were solved by almost everyone or the specialist easily. Increasing difficulty here helps prevent the current_affairs_fan from over-solving.",
+        "expected_effect": "Should reduce the current_affairs_fan's solve count by making their niche words harder for them and others.",
+        "applied": true,
+        "signature": "difficulty_by_topic.current_affairs|set|4",
+        "applied_value": 4
+      },
+      {
+        "field": "word_selection_notes",
+        "action": "add_rule",
+        "numeric_value": null,
+        "rule_text": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas.",
+        "remove_index": null,
+        "reason": "With 6 of 8 words in the headline, the puzzle was too accessible to all personas. Shifting toward body-only words will utilize the lower solve rates for 'other_body' content.",
+        "expected_effect": "Will lower the overall solve counts for all personas by reducing the number of 'easy' headline-based answers.",
+        "applied": true,
+        "signature": "word_selection_notes|add_rule|prioritize words that appear in the article body but not the headline to increase the challenge for non-specialist personas.",
+        "applied_value": "Prioritize words that appear in the article body but NOT the headline to increase the challenge for non-specialist personas."
+      }
+    ]
+  },
+  "word_meta": {
+    "1A": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "politics/2026/dec/28/andy-burnham-constituents-ashton-in-makerfield-greater-manchester",
+      "supporting_sentence": "He said: “I voted to come out, for Brexit, but that was 10 years ago.",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "1D": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "business/2026/dec/28/bayer-early-uk-access-cancer-drugs-vat-lifted-pharma",
+      "supporting_sentence": "Bayer to resume scheme giving UK patients early access to cancer drugs",
+      "length": 5,
+      "target_difficulty": 2
+    },
+    "2A": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "culture/2026/dec/28/japanese-anime-manga-popularity-surges-british-teenagers",
+      "supporting_sentence": "Whether it is the action-packed panels of a super-powered ninja comic or the heated rivalry of cartoon Tokyo baseball players, young people are driving record interest in anime and manga across the UK – with more than a third of young Britons being fans of the Japanese entertainment forms.",
+      "length": 5,
+      "target_difficulty": 3
+    },
+    "3D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 6,
+      "article_id": "football/2026/dec/28/david-raya-feels-premier-league-harder-arsenal-title-defence",
+      "supporting_sentence": "David Raya feels Premier League is harder after latest hit to Arsenal’s title defence",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "4D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 3,
+      "article_id": "books/2026/dec/28/birth-of-a-culture-by-grandmaster-flash-and-scoop-jackson-review-hip-hops-origin-story",
+      "supporting_sentence": "Birth of a Culture by Grandmaster Flash and Scoop Jackson review – hip-hop’s origin story",
+      "length": 5,
+      "target_difficulty": 2
+    },
+    "5A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "sport/2026/dec/28/pedro-montero-marlins-pitcher-dies-mlb",
+      "supporting_sentence": "Marlins mourn ‘heartbreaking loss’ after death of 19-year-old pitcher Pedro Montero",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "6D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 9,
+      "article_id": "film/2026/dec/28/kikis-delivery-service-hayao-miyazaki-feelgood-movie",
+      "supporting_sentence": "‘Whenever I feel like I’ve lost my direction’: why Kiki’s Delivery Service is my feelgood movie",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "7A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 4,
+      "article_id": "football/2026/dec/28/gianni-infantino-pledges-detail-costs-scrapped-fifa-forward-enterprise-plans",
+      "supporting_sentence": "Gianni Infantino pledges to detail costs of scrapped Fifa Forward Enterprise plans",
+      "length": 9,
+      "target_difficulty": 2
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 6,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "passed",
+        "1D": "solved",
+        "2A": "passed",
+        "3D": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "",
+        "1D": "BAYER",
+        "2A": "",
+        "3D": "ARSENAL",
+        "4D": "BIRTH",
+        "5A": "MARLINS",
+        "6D": "KIKI",
+        "7A": "INFANTINO"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2A",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "3D",
+              "guess": "ARSENAL",
+              "confidence": 0.98,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MARLINS",
+              "confidence": 0.98,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "INFANTINO",
+              "confidence": 0.98,
+              "result": "correct"
+            },
+            {
+              "word": "1D",
+              "guess": "BAYER",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "BIRTH",
+              "confidence": 0.95,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1A",
+            "2A",
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "6D",
+              "guess": "KIKI",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "1A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "2A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "passed",
+        "1D": "solved",
+        "2A": "solved",
+        "3D": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "",
+        "1D": "BAYER",
+        "2A": "TOKYO",
+        "3D": "ARSENAL",
+        "4D": "BIRTH",
+        "5A": "MARLINS",
+        "6D": "KIKI",
+        "7A": "INFANTINO"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2A",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "BAYER",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "2A",
+              "guess": "TOKYO",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "ARSENAL",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "BIRTH",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MARLINS",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "INFANTINO",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "IKIK",
+              "confidence": 0.0,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1A",
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "6D",
+              "guess": "KIKI",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "1A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 8,
+      "gave_up": false,
+      "turns_used": 1,
+      "word_outcomes": {
+        "1A": "solved",
+        "1D": "solved",
+        "2A": "solved",
+        "3D": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "BREXIT",
+        "1D": "BAYER",
+        "2A": "TOKYO",
+        "3D": "ARSENAL",
+        "4D": "BIRTH",
+        "5A": "MARLINS",
+        "6D": "KIKI",
+        "7A": "INFANTINO"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2A",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "BREXIT",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "1D",
+              "guess": "BAYER",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "ARSENAL",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "BIRTH",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MARLINS",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "KIKI",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "INFANTINO",
+              "confidence": 0.95,
+              "result": "correct"
+            },
+            {
+              "word": "2A",
+              "guess": "TOKYO",
+              "confidence": 0.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.671,
+      "expected_loss": 0.244
+    },
+    "entertainment_fan": {
+      "expected_solves": 6.173,
+      "expected_loss": 0.525
+    },
+    "current_affairs_fan": {
+      "expected_solves": 6.393,
+      "expected_loss": 0.588
+    }
+  }
+}

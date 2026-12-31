@@ -1,0 +1,244 @@
+{
+  "puzzle_id": "round-5-old",
+  "news_date": "2026-12-29",
+  "grid": [
+    "#G#######",
+    "#O##R##C#",
+    "TOTTENHAM",
+    "#G##E##P#",
+    "#LEEDS#T#",
+    "#E###T#A#",
+    "####MUSIC",
+    "#####D#N#",
+    "#STORY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 2,
+      "answer": "GOOGLE",
+      "clue": "Tech giant whose Gemini AI models had linked code stolen by cyber-attackers",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Cyber-attackers steal code linked to Google’s Gemini AI models",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/google-says-hackers-stole-code-linked-to-gemini-ai-models-over-christmas",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 2,
+      "col": 5,
+      "answer": "REED",
+      "clue": "Surname of the recruitment firm boss who warns AI is devouring UK jobs",
+      "topic": "current_affairs",
+      "source": {
+        "title": "UK jobs being ‘devoured’ by AI, says boss of recruitment firm Reed",
+        "url": "https://www.theguardian.com/technology/2026/dec/29/uk-jobs-being-devoured-by-ai-says-boss-of-recruitment-firm-reed",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 8,
+      "answer": "CAPTAIN",
+      "clue": "Title held by Eoin Morgan, who is noted as an England 50-over World Cup winner",
+      "topic": "sports",
+      "source": {
+        "title": "Former England cricketer could face charges over sexual assault and drink-spiking allegations",
+        "url": "https://www.theguardian.com/sport/2026/dec/29/former-england-cricketer-could-face-charges-over-sexual-assault-and-drink-spiking-allegations",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TOTTENHAM",
+      "clue": "Football club whose home turf hosted Brighton after Kostoulas earned a point",
+      "topic": "sports",
+      "source": {
+        "title": "Kostoulas earns point for Brighton at Tottenham after Marmoush’s fast start",
+        "url": "https://www.theguardian.com/football/2026/dec/29/tottenham-brighton-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "LEEDS",
+      "clue": "Football team that marched up to fourth by ending Hull's unbeaten home run",
+      "topic": "sports",
+      "source": {
+        "title": "Leeds march up to fourth with crushing win to end Hull’s unbeaten home run",
+        "url": "https://www.theguardian.com/football/2026/dec/29/hull-leeds-premier-league-match-report",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "STUDY",
+      "clue": "Research finding that crime fiction fans read for the people rather than puzzles",
+      "topic": "entertainment",
+      "source": {
+        "title": "Whodunnit? Who cares: study finds crime fiction fans read for the people, not the puzzle",
+        "url": "https://www.theguardian.com/books/2026/dec/29/crime-fiction-fans-read-for-the-people-not-the-puzzle",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 7,
+      "col": 5,
+      "answer": "MUSIC",
+      "clue": "Instrumental art form made infectious and accessible by readers' best albums",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘Hasn’t been off my turntable’: readers’ best albums of the year",
+        "url": "https://www.theguardian.com/music/2026/dec/29/readers-best-albums-of-the-year-music-2026",
+        "published_date": "2026-12-29"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 2,
+      "answer": "STORY",
+      "clue": "Deeply touching Parkinson's television narrative starring Rhys Ifans and Laura Linney",
+      "topic": "entertainment",
+      "source": {
+        "title": "TV tonight: Rhys Ifans and Laura Linney star in a deeply touching Parkinson’s story",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/29/tv-tonight-rhys-ifans-and-laura-linney-star-in-a-deeply-touching-parkinsons-story",
+        "published_date": "2026-12-29"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "2D",
+          "guess": "REED"
+        },
+        {
+          "word": "3D",
+          "guess": "CAPTAIN"
+        },
+        {
+          "word": "4A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "6D",
+          "guess": "STUDY"
+        },
+        {
+          "word": "7A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "8A",
+          "guess": "SHOWS"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "GOOGLE"
+        },
+        {
+          "word": "2D",
+          "guess": "REED"
+        },
+        {
+          "word": "4A",
+          "guess": "TOTTENHAM"
+        },
+        {
+          "word": "5A",
+          "guess": "LEEDS"
+        },
+        {
+          "word": "6D",
+          "guess": "STUDY"
+        },
+        {
+          "word": "7A",
+          "guess": "MUSIC"
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "3D",
+          "guess": ""
+        },
+        {
+          "word": "4A",
+          "guess": ""
+        },
+        {
+          "word": "5A",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 0
+    }
+  ]
+}

@@ -1,0 +1,441 @@
+{
+  "puzzle_id": "final-1",
+  "word_meta": {
+    "1A": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+      "supporting_sentence": "A TikTok of Dua Lipa loading her Diet Coke with pickles and jalapeños went viral in 2024, while the footballer Kieran Trippier and the Wimbledon tennis champion Carlos Alcaraz have been spotted drinking pickle juice to alleviate cramping during matches.",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "1D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+      "supporting_sentence": "As if to emphasise the point that illegal drugs have become pervasive, Bristol was found to be the ketamine capital of Europe as measured by the amount of the drug in the wastewater.",
+      "length": 8,
+      "target_difficulty": 3
+    },
+    "2D": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 1,
+      "article_id": "politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+      "supporting_sentence": "Flounce of the year?",
+      "length": 7,
+      "target_difficulty": 2
+    },
+    "3A": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+      "supporting_sentence": "Although never particularly complimentary about its central location of Tulsa – “the kind of place a man would be pleased to go missing from,” states the opening narration – Harjo is careful to paint it as rich in life.",
+      "length": 5,
+      "target_difficulty": 3
+    },
+    "4D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 1,
+      "article_id": "tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+      "supporting_sentence": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "5A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 6,
+      "article_id": "football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+      "supporting_sentence": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "6D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 12,
+      "article_id": "sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+      "supporting_sentence": "Gloucester roar into Prem top four after red mist descends on Sale",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "7A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 3,
+      "article_id": "football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+      "supporting_sentence": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+      "length": 5,
+      "target_difficulty": 2
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 5,
+      "gave_up": true,
+      "turns_used": 4,
+      "word_outcomes": {
+        "1A": "passed",
+        "1D": "passed",
+        "2D": "solved",
+        "3A": "passed",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "",
+        "1D": "",
+        "2D": "FLOUNCE",
+        "3A": "",
+        "4D": "LUDWIG",
+        "5A": "MADDISON",
+        "6D": "SALE",
+        "7A": "GRUEV"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2D",
+            "3A",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "2D",
+              "guess": "FLOUNCE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MADDISON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "SALE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "GRUEV",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1D",
+            "4D"
+          ],
+          "events": [
+            {
+              "word": "4D",
+              "guess": "LUDWIG",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 3,
+          "eligible": [
+            "3A"
+          ],
+          "events": [
+            {
+              "word": "3A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 4,
+          "eligible": [],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "1D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 3,
+          "gave_up": true
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 6,
+      "gave_up": false,
+      "turns_used": 3,
+      "word_outcomes": {
+        "1A": "passed",
+        "1D": "passed",
+        "2D": "solved",
+        "3A": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "",
+        "1D": "",
+        "2D": "FLOUNCE",
+        "3A": "TULSA",
+        "4D": "LUDWIG",
+        "5A": "MADDISON",
+        "6D": "SALE",
+        "7A": "GRUEV"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2D",
+            "3A",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "3A",
+              "guess": "TULSA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "LUDWIG",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MADDISON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "SALE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "GRUEV",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "FLOUNCE",
+              "confidence": 0.9,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1D"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 3,
+          "eligible": [],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "1D": "solved",
+        "2D": "solved",
+        "3A": "passed",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved"
+      },
+      "last_guesses": {
+        "1A": "KIERAN",
+        "1D": "KETAMINE",
+        "2D": "FLOUNCE",
+        "3A": "",
+        "4D": "LUDWIG",
+        "5A": "MADDISON",
+        "6D": "SALE",
+        "7A": "GRUEV"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "1D",
+            "2D",
+            "3A",
+            "4D",
+            "5A",
+            "6D",
+            "7A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "KIERAN",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "1D",
+              "guess": "KETAMINE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "FLOUNCE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "LUDWIG",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "MADDISON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "SALE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "GRUEV",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "3A",
+              "guess": "ETHEL",
+              "confidence": 0.0,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "3A"
+          ],
+          "events": [
+            {
+              "word": "3A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.055,
+      "expected_loss": 0.339
+    },
+    "entertainment_fan": {
+      "expected_solves": 6.181,
+      "expected_loss": 0.473
+    },
+    "current_affairs_fan": {
+      "expected_solves": 6.604,
+      "expected_loss": 0.725
+    }
+  }
+}

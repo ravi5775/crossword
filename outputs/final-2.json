@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-2",
+  "news_date": "2026-12-27",
+  "grid": [
+    "D######V#",
+    "H##C###I#",
+    "ATKINSON#",
+    "K##N#T#T#",
+    "ARTETA#E#",
+    "#A#M#Y#D#",
+    "#D#A#####",
+    "#I#######",
+    "COMEDY###"
+  ],
+  "words": [
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "DHAKA",
+      "clue": "Capital city destination where arrested ousted politicians face being sent immediately.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Bangladesh’s ousted PM Sheikh Hasina faces ‘immediate’ arrest if she returns Monday, prosecutor warns",
+        "url": "https://www.theguardian.com/world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "VINTED",
+      "clue": "Secondhand online marketplace expecting a surge in listings on Sell-It Sunday.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Boxing Day shopper numbers down almost 10% in UK compared with 2025",
+        "url": "https://www.theguardian.com/business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 4,
+      "answer": "CINEMA",
+      "clue": "Art form questioning whether it is having its biggest LGBTQ+ year yet.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+        "url": "https://www.theguardian.com/film/2026/dec/27/lgbtq-queer-cinema-film",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "4A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "ATKINSON",
+      "clue": "Surname of the English cricketer who rescued the team with the bat.",
+      "topic": "sports",
+      "source": {
+        "title": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+        "url": "https://www.theguardian.com/sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "5D",
+      "direction": "down",
+      "row": 3,
+      "col": 6,
+      "answer": "STAY",
+      "clue": "Pochettino's desire for Rashford regarding his future at Manchester United.",
+      "topic": "sports",
+      "source": {
+        "title": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "6A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "ARTETA",
+      "clue": "Surname of the Arsenal manager who said his team needed to look in the mirror.",
+      "topic": "sports",
+      "source": {
+        "title": "Mikel Arteta says Arsenal ‘need to look in the mirror’ after Crystal Palace draw",
+        "url": "https://www.theguardian.com/football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "7D",
+      "direction": "down",
+      "row": 5,
+      "col": 2,
+      "answer": "RADIO",
+      "clue": "Medium associated with hidden pirate transmitters designed to look like trees.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+        "published_date": "2026-12-27"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 9,
+      "col": 1,
+      "answer": "COMEDY",
+      "clue": "TV genre of Curb Your Enthusiasm known for excruciating embarrassment and awkwardness.",
+      "topic": "entertainment",
+      "source": {
+        "title": "‘The ick to end all icks!’ It’s the TV letdowns of the year",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+        "published_date": "2026-12-27"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5D",
+          "guess": "STAY"
+        },
+        {
+          "word": "6A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "3D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "7D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5D",
+          "guess": "STAY"
+        },
+        {
+          "word": "6A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "3D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "8A",
+          "guess": "SKETCH"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1D",
+          "guess": "DHAKA"
+        },
+        {
+          "word": "2D",
+          "guess": "VINTED"
+        },
+        {
+          "word": "4A",
+          "guess": "ATKINSON"
+        },
+        {
+          "word": "5D",
+          "guess": "STAY"
+        },
+        {
+          "word": "6A",
+          "guess": "ARTETA"
+        },
+        {
+          "word": "7D",
+          "guess": "RADIO"
+        },
+        {
+          "word": "3D",
+          "guess": "CINEMA"
+        },
+        {
+          "word": "8A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

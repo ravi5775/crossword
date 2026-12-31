@@ -1,0 +1,447 @@
+{
+  "puzzle_id": "final-3",
+  "word_meta": {
+    "1A": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 9,
+      "article_id": "business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+      "supporting_sentence": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "2D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+      "supporting_sentence": "A family that kept 84 dogs in “horrific” conditions in a house near Doncaster have been banned from keeping animals for life.",
+      "length": 9,
+      "target_difficulty": 3
+    },
+    "3D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 4,
+      "article_id": "film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+      "supporting_sentence": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "4D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "football/2026/dec/30/coventry-brentford-premier-league-match-report",
+      "supporting_sentence": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "5A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 3,
+      "article_id": "sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+      "supporting_sentence": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+      "length": 9,
+      "target_difficulty": 2
+    },
+    "6D": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 1,
+      "article_id": "books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+      "supporting_sentence": "A Faustian bargain is a fine literary device, whether you are Christopher Marlowe or the makers of Bedazzled.",
+      "length": 7,
+      "target_difficulty": 3
+    },
+    "7A": {
+      "topic": "current_affairs",
+      "in_headline": true,
+      "body_count": 5,
+      "article_id": "world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+      "supporting_sentence": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "8A": {
+      "topic": "sports",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+      "supporting_sentence": "The former US Open champion will represent Great Britain in Sydney, where she is scheduled to face France’s Diane Parry on Friday night (UK time) before taking on Australia’s Talia Gibson on Sunday.",
+      "length": 6,
+      "target_difficulty": 3
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 5,
+      "gave_up": true,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "passed",
+        "3D": "solved",
+        "4D": "wrong",
+        "5A": "solved",
+        "6D": "passed",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "ALDI",
+        "2D": "",
+        "3D": "SETH",
+        "4D": "IGORTH",
+        "5A": "BEDINGHAM",
+        "6D": "",
+        "7A": "HAVANA",
+        "8A": "SYDNEY"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "ALDI",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "YORKSHIRE",
+              "confidence": 1.0,
+              "result": "wrong"
+            },
+            {
+              "word": "3D",
+              "guess": "SETH",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "IGOR",
+              "confidence": 1.0,
+              "result": "wrong"
+            },
+            {
+              "word": "5A",
+              "guess": "BEDINGHAM",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "RODGER",
+              "confidence": 1.0,
+              "result": "wrong"
+            },
+            {
+              "word": "7A",
+              "guess": "HAVANA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "SYDNEY",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "2D",
+            "4D",
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "4D",
+              "guess": "IGORTH",
+              "confidence": 0.0,
+              "result": "wrong"
+            },
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "6D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 3,
+          "gave_up": true
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "passed",
+        "3D": "solved",
+        "4D": "solved",
+        "5A": "solved",
+        "6D": "solved",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "ALDI",
+        "2D": "",
+        "3D": "SETH",
+        "4D": "THIAGO",
+        "5A": "BEDINGHAM",
+        "6D": "MARLOWE",
+        "7A": "HAVANA",
+        "8A": "SYDNEY"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "ALDI",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "YORKSHIRE",
+              "confidence": 1.0,
+              "result": "wrong"
+            },
+            {
+              "word": "3D",
+              "guess": "SETH",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "THIAGO",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5A",
+              "guess": "BEDINGHAM",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "MARLOWE",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "HAVANA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "SYDNEY",
+              "confidence": 0.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "2D"
+          ],
+          "events": [
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 6,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1A": "solved",
+        "2D": "solved",
+        "3D": "solved",
+        "4D": "passed",
+        "5A": "solved",
+        "6D": "passed",
+        "7A": "solved",
+        "8A": "solved"
+      },
+      "last_guesses": {
+        "1A": "ALDI",
+        "2D": "DONCASTER",
+        "3D": "SETH",
+        "4D": "",
+        "5A": "BEDINGHAM",
+        "6D": "",
+        "7A": "HAVANA",
+        "8A": "SYDNEY"
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1A",
+            "2D",
+            "3D",
+            "4D",
+            "5A",
+            "6D",
+            "7A",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1A",
+              "guess": "ALDI",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "DONCASTER",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "SETH",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4D",
+              "guess": "IGOR",
+              "confidence": 1.0,
+              "result": "wrong"
+            },
+            {
+              "word": "5A",
+              "guess": "BEDINGHAM",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7A",
+              "guess": "HAVANA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6D",
+              "guess": "GOETHE",
+              "confidence": 0.0,
+              "result": "wrong"
+            },
+            {
+              "word": "8A",
+              "guess": "SYDNEY",
+              "confidence": 0.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "4D",
+            "6D"
+          ],
+          "events": [
+            {
+              "word": "4D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "6D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 2,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.327,
+      "expected_loss": 0.34
+    },
+    "entertainment_fan": {
+      "expected_solves": 6.181,
+      "expected_loss": 0.473
+    },
+    "current_affairs_fan": {
+      "expected_solves": 5.908,
+      "expected_loss": 0.333
+    }
+  }
+}

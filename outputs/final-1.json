@@ -1,0 +1,252 @@
+{
+  "puzzle_id": "final-1",
+  "news_date": "2026-12-26",
+  "grid": [
+    "KIERAN#F#",
+    "E######L#",
+    "TULSA##O#",
+    "A#U####U#",
+    "MADDISON#",
+    "I#W##A#C#",
+    "N#I##L#E#",
+    "E#GRUEV##",
+    "#########"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 1,
+      "answer": "KIERAN",
+      "clue": "Given name of the footballer spotted drinking pickle juice to alleviate match cramps",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pass the brine! Pickle juice drinks prove popular this Christmas",
+        "url": "https://www.theguardian.com/business/2026/dec/26/pickle-juice-brine-soft-drinks-christmas",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "1D",
+      "direction": "down",
+      "row": 1,
+      "col": 1,
+      "answer": "KETAMINE",
+      "clue": "Substance that made Bristol the European capital based on wastewater measurements",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Drugs are a drain on Britain’s economy. Politicians must tackle the issue head on",
+        "url": "https://www.theguardian.com/business/2026/dec/26/drugs-britain-economy-burnham-10-year-plan",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 8,
+      "answer": "FLOUNCE",
+      "clue": "Dramatic departure featured as a category in the alternative politics awards",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Flounce of the year? Keir – it’s our 2026 alternative politics awards",
+        "url": "https://www.theguardian.com/politics/2026/dec/26/john-crace-2026-alternative-politics-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "3A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "TULSA",
+      "clue": "Central location described in narration as a place a man might want to go missing from",
+      "topic": "entertainment",
+      "source": {
+        "title": "The Lowdown review – can someone please shower Ethan Hawke with all the awards?",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/the-lowdown-review-can-someone-please-shower-ethan-hawke-with-all-the-awards",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 3,
+      "col": 3,
+      "answer": "LUDWIG",
+      "clue": "Surname of the title character in a festive TV special starring David Suchet",
+      "topic": "entertainment",
+      "source": {
+        "title": "Boxing Day TV: David Suchet stars in the fun Ludwig Christmas special",
+        "url": "https://www.theguardian.com/tv-and-radio/2026/dec/26/boxing-day-tv-david-suchet-stars-in-the-fun-ludwig-christmas-special",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 5,
+      "col": 1,
+      "answer": "MADDISON",
+      "clue": "Player who rewards tenacious Spurs and extends Bournemouth's lean run",
+      "topic": "sports",
+      "source": {
+        "title": "Maddison rewards tenacious Spurs and extends Bournemouth’s lean run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/tottenham-bournemouth-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 5,
+      "col": 6,
+      "answer": "SALE",
+      "clue": "Rugby team that faces Gloucester after red mist descends",
+      "topic": "sports",
+      "source": {
+        "title": "Gloucester roar into Prem top four after red mist descends on Sale",
+        "url": "https://www.theguardian.com/sport/2026/dec/26/sale-gloucester-prem-rugby-union-match-report",
+        "published_date": "2026-12-26"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 8,
+      "col": 3,
+      "answer": "GRUEV",
+      "clue": "Midfielder whose comedy long-range own goal sinks Leeds",
+      "topic": "sports",
+      "source": {
+        "title": "Gruev’s comedy long-range own goal sinks Leeds as Aston Villa extend unbeaten run",
+        "url": "https://www.theguardian.com/football/2026/dec/26/aston-villa-leeds-premier-league-match-report",
+        "published_date": "2026-12-26"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "2D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "5A",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "6D",
+          "guess": "SALE"
+        },
+        {
+          "word": "7A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "4D",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "3A",
+          "guess": "TULSA"
+        },
+        {
+          "word": "4D",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "5A",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "6D",
+          "guess": "SALE"
+        },
+        {
+          "word": "7A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "2D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "1D",
+          "guess": ""
+        },
+        {
+          "word": "1A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "KIERAN"
+        },
+        {
+          "word": "1D",
+          "guess": "KETAMINE"
+        },
+        {
+          "word": "2D",
+          "guess": "FLOUNCE"
+        },
+        {
+          "word": "4D",
+          "guess": "LUDWIG"
+        },
+        {
+          "word": "5A",
+          "guess": "MADDISON"
+        },
+        {
+          "word": "6D",
+          "guess": "SALE"
+        },
+        {
+          "word": "7A",
+          "guess": "GRUEV"
+        },
+        {
+          "word": "3A",
+          "guess": "ETHEL"
+        },
+        {
+          "word": "3A",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    }
+  ]
+}

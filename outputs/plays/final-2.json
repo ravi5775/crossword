@@ -1,0 +1,437 @@
+{
+  "puzzle_id": "final-2",
+  "word_meta": {
+    "1D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "world/2026/dec/27/bangladesh-sheikh-hasina-return-immediate-arrest-prosecutor",
+      "supporting_sentence": "“They will be arrested immediately and sent to Dhaka.",
+      "length": 5,
+      "target_difficulty": 3
+    },
+    "2D": {
+      "topic": "current_affairs",
+      "in_headline": false,
+      "body_count": 3,
+      "article_id": "business/2026/dec/27/fewer-shoppers-uk-high-streets-boxing-day-budgets-weather",
+      "supporting_sentence": "The secondhand online marketplace Vinted was expecting a surge in listings and sales on what it called “Sell-It Sunday”, as people put their unwanted gifts up for sale.",
+      "length": 6,
+      "target_difficulty": 3
+    },
+    "3D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 3,
+      "article_id": "film/2026/dec/27/lgbtq-queer-cinema-film",
+      "supporting_sentence": "Sex, drugs and million-dollar deals: is this LGBTQ+ cinema’s biggest year yet?",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "4A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 8,
+      "article_id": "sport/2026/dec/27/south-africa-england-second-test-day-two-match-report-cricket",
+      "supporting_sentence": "Gus Atkinson rescues England with bat in second Test before South Africa dig in",
+      "length": 8,
+      "target_difficulty": 2
+    },
+    "5D": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 1,
+      "article_id": "football/2026/dec/27/mauricio-pochettino-marcus-rashford-manchester-united-nottingham-forest-premier-league-bayern-munich",
+      "supporting_sentence": "Pochettino wants Rashford to stay at Manchester United amid Bayern interest",
+      "length": 4,
+      "target_difficulty": 2
+    },
+    "6A": {
+      "topic": "sports",
+      "in_headline": true,
+      "body_count": 3,
+      "article_id": "football/2026/dec/27/mikel-arteta-thomas-frank-crystal-palace-arsenal-premier-league",
+      "supporting_sentence": "Mikel Arteta said that Arsenal only had themselves to blame after failing to see out victory against relegation-threatened Crystal Palace, cutting their lead at the top of the table to four points.",
+      "length": 6,
+      "target_difficulty": 2
+    },
+    "7D": {
+      "topic": "entertainment",
+      "in_headline": true,
+      "body_count": 19,
+      "article_id": "tv-and-radio/2026/dec/27/radio-buffs-call-for-urgent-action-to-save-london-hidden-transmittors",
+      "supporting_sentence": "‘I made it look like a tree’: pirate radio buffs want urgent action to save London’s hidden transmitters",
+      "length": 5,
+      "target_difficulty": 2
+    },
+    "8A": {
+      "topic": "entertainment",
+      "in_headline": false,
+      "body_count": 2,
+      "article_id": "tv-and-radio/2026/dec/27/tv-letdowns-flops-2026",
+      "supporting_sentence": "It’s basically the comedy aesthetic of Curb Your Enthusiasm (excruciating embarrassment, boredom and awkwardness), only dressed in breeches and a powdered wig, twiddling its thumbs and assuming that coasting on reputation will be enough.",
+      "length": 6,
+      "target_difficulty": 3
+    }
+  },
+  "detailed_plays": [
+    {
+      "persona": "sports_fan",
+      "no_reading": false,
+      "miss_limit": 3,
+      "words_solved": 5,
+      "gave_up": true,
+      "turns_used": 4,
+      "word_outcomes": {
+        "1D": "passed",
+        "2D": "passed",
+        "3D": "solved",
+        "4A": "solved",
+        "5D": "solved",
+        "6A": "solved",
+        "7D": "solved",
+        "8A": "passed"
+      },
+      "last_guesses": {
+        "1D": "",
+        "2D": "",
+        "3D": "CINEMA",
+        "4A": "ATKINSON",
+        "5D": "STAY",
+        "6A": "ARTETA",
+        "7D": "RADIO",
+        "8A": ""
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3D",
+            "4A",
+            "5D",
+            "6A",
+            "7D",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "4A",
+              "guess": "ATKINSON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "STAY",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "ARTETA",
+              "confidence": 1.0,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1D",
+            "2D",
+            "3D",
+            "7D"
+          ],
+          "events": [
+            {
+              "word": "3D",
+              "guess": "CINEMA",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "7D",
+              "guess": "RADIO",
+              "confidence": 0.9,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 3,
+          "eligible": [
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "8A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 4,
+          "eligible": [],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 3,
+          "gave_up": true
+        }
+      ]
+    },
+    {
+      "persona": "entertainment_fan",
+      "no_reading": false,
+      "miss_limit": 4,
+      "words_solved": 5,
+      "gave_up": true,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1D": "passed",
+        "2D": "passed",
+        "3D": "solved",
+        "4A": "solved",
+        "5D": "solved",
+        "6A": "solved",
+        "7D": "solved",
+        "8A": "passed"
+      },
+      "last_guesses": {
+        "1D": "",
+        "2D": "",
+        "3D": "CINEMA",
+        "4A": "ATKINSON",
+        "5D": "STAY",
+        "6A": "ARTETA",
+        "7D": "RADIO",
+        "8A": ""
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3D",
+            "4A",
+            "5D",
+            "6A",
+            "7D",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "4A",
+              "guess": "ATKINSON",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "STAY",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "ARTETA",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "7D",
+              "guess": "RADIO",
+              "confidence": 0.9,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "CINEMA",
+              "confidence": 0.8,
+              "result": "correct"
+            },
+            {
+              "word": "8A",
+              "guess": "SKETCH",
+              "confidence": 0.8,
+              "result": "wrong"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "1D",
+            "2D",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "2D",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            },
+            {
+              "word": "8A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 4,
+          "gave_up": true
+        }
+      ]
+    },
+    {
+      "persona": "current_affairs_fan",
+      "no_reading": false,
+      "miss_limit": 6,
+      "words_solved": 7,
+      "gave_up": false,
+      "turns_used": 2,
+      "word_outcomes": {
+        "1D": "solved",
+        "2D": "solved",
+        "3D": "solved",
+        "4A": "solved",
+        "5D": "solved",
+        "6A": "solved",
+        "7D": "solved",
+        "8A": "passed"
+      },
+      "last_guesses": {
+        "1D": "DHAKA",
+        "2D": "VINTED",
+        "3D": "CINEMA",
+        "4A": "ATKINSON",
+        "5D": "STAY",
+        "6A": "ARTETA",
+        "7D": "RADIO",
+        "8A": ""
+      },
+      "turns": [
+        {
+          "turn": 1,
+          "eligible": [
+            "1D",
+            "2D",
+            "3D",
+            "4A",
+            "5D",
+            "6A",
+            "7D",
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "1D",
+              "guess": "DHAKA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "2D",
+              "guess": "VINTED",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "4A",
+              "guess": "ATKINSON",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "5D",
+              "guess": "STAY",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "6A",
+              "guess": "ARTETA",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "7D",
+              "guess": "RADIO",
+              "confidence": 1.0,
+              "result": "correct"
+            },
+            {
+              "word": "3D",
+              "guess": "CINEMA",
+              "confidence": 0.8,
+              "result": "correct"
+            }
+          ],
+          "consecutive_misses_after": 0,
+          "gave_up": false
+        },
+        {
+          "turn": 2,
+          "eligible": [
+            "8A"
+          ],
+          "events": [
+            {
+              "word": "8A",
+              "guess": "",
+              "confidence": 0.0,
+              "result": "pass_miss"
+            }
+          ],
+          "consecutive_misses_after": 1,
+          "gave_up": false
+        }
+      ]
+    }
+  ],
+  "predictions": {
+    "sports_fan": {
+      "expected_solves": 5.055,
+      "expected_loss": 0.339
+    },
+    "entertainment_fan": {
+      "expected_solves": 6.024,
+      "expected_loss": 0.445
+    },
+    "current_affairs_fan": {
+      "expected_solves": 6.689,
+      "expected_loss": 0.777
+    }
+  }
+}

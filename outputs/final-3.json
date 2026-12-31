@@ -1,0 +1,272 @@
+{
+  "puzzle_id": "final-3",
+  "news_date": "2026-12-30",
+  "grid": [
+    "##ALDI###",
+    "#S##O#T##",
+    "BEDINGHAM",
+    "#T##C#I#A",
+    "#HAVANA#R",
+    "####S#G#L",
+    "####T#O#O",
+    "SYDNEY##W",
+    "####R###E"
+  ],
+  "words": [
+    {
+      "id": "1A",
+      "direction": "across",
+      "row": 1,
+      "col": 3,
+      "answer": "ALDI",
+      "clue": "Supermarket chain whose festive takings flatlined despite record transactions.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Aldi’s takings in run-up to Christmas flatline despite record 65m transactions",
+        "url": "https://www.theguardian.com/business/2026/dec/30/aldi-christmas-earnings-flatline-record-transactions",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "2D",
+      "direction": "down",
+      "row": 1,
+      "col": 5,
+      "answer": "DONCASTER",
+      "clue": "Town near which a family was banned for keeping 84 dogs in squalor.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Yorkshire family sentenced for keeping 84 dogs in ‘filth and squalor’",
+        "url": "https://www.theguardian.com/world/2026/dec/30/yorkshire-family-sentenced-for-keeping-84-dogs-in-filth-and-squalor",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "3D",
+      "direction": "down",
+      "row": 2,
+      "col": 2,
+      "answer": "SETH",
+      "clue": "First name of the actor whose mother received an apology from Joyce Carol Oates.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Joyce Carol Oates apologises to Seth Rogen’s mother after calling actor ‘thoroughly unattractive’",
+        "url": "https://www.theguardian.com/film/2026/dec/30/joyce-carol-oates-apology-seth-rogen-mother-the-invite",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "4D",
+      "direction": "down",
+      "row": 2,
+      "col": 7,
+      "answer": "THIAGO",
+      "clue": "First name of the Brentford player who pulled the strings against Coventry.",
+      "topic": "sports",
+      "source": {
+        "title": "Igor Thiago pulls the strings as Brentford punish 10-man Coventry",
+        "url": "https://www.theguardian.com/football/2026/dec/30/coventry-brentford-premier-league-match-report",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "5A",
+      "direction": "across",
+      "row": 3,
+      "col": 1,
+      "answer": "BEDINGHAM",
+      "clue": "Surname of the cricketer who seized his chance after a job swap went wrong.",
+      "topic": "sports",
+      "source": {
+        "title": "Cox-Smith job swap went wrong and Bedingham seized his chance: Test match takeaways",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/cox-smith-bedingham-test-match-takeaways-south-africa-england-cricket",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "6D",
+      "direction": "down",
+      "row": 3,
+      "col": 9,
+      "answer": "MARLOWE",
+      "clue": "Surname of the literary figure associated with a Faustian bargain.",
+      "topic": "entertainment",
+      "source": {
+        "title": "Death’s a Bitch by Eloise Rodger review – a deal with Death drives a darkly fun debut",
+        "url": "https://www.theguardian.com/books/2026/dec/30/deaths-a-bitch-by-eloise-rodger-review-a-deal-with-death-drives-a-darkly-fun-debut",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "7A",
+      "direction": "across",
+      "row": 5,
+      "col": 2,
+      "answer": "HAVANA",
+      "clue": "Capital city where a strike prompted the Pope to urge sincere dialogue.",
+      "topic": "current_affairs",
+      "source": {
+        "title": "Pope Leo urges US and Cuba to open ‘sincere dialogue’ after Havana strike",
+        "url": "https://www.theguardian.com/world/2026/dec/30/pope-concern-welfare-cuba-us-attack",
+        "published_date": "2026-12-30"
+      }
+    },
+    {
+      "id": "8A",
+      "direction": "across",
+      "row": 8,
+      "col": 1,
+      "answer": "SYDNEY",
+      "clue": "Australian city hosting Emma Raducanu for her United Cup comeback.",
+      "topic": "sports",
+      "source": {
+        "title": "Emma Raducanu confident in body before latest comeback at United Cup",
+        "url": "https://www.theguardian.com/sport/2026/dec/30/emma-raducanu-tennis-fitness-comeback",
+        "published_date": "2026-12-30"
+      }
+    }
+  ],
+  "plays": [
+    {
+      "persona": "sports_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "2D",
+          "guess": "YORKSHIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "SETH"
+        },
+        {
+          "word": "4D",
+          "guess": "IGOR"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "RODGER"
+        },
+        {
+          "word": "7A",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "4D",
+          "guess": "IGORTH"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": true,
+      "words_solved": 5
+    },
+    {
+      "persona": "entertainment_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "2D",
+          "guess": "YORKSHIRE"
+        },
+        {
+          "word": "3D",
+          "guess": "SETH"
+        },
+        {
+          "word": "4D",
+          "guess": "THIAGO"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "6D",
+          "guess": "MARLOWE"
+        },
+        {
+          "word": "7A",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "2D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 7
+    },
+    {
+      "persona": "current_affairs_fan",
+      "attempts": [
+        {
+          "word": "1A",
+          "guess": "ALDI"
+        },
+        {
+          "word": "2D",
+          "guess": "DONCASTER"
+        },
+        {
+          "word": "3D",
+          "guess": "SETH"
+        },
+        {
+          "word": "4D",
+          "guess": "IGOR"
+        },
+        {
+          "word": "5A",
+          "guess": "BEDINGHAM"
+        },
+        {
+          "word": "7A",
+          "guess": "HAVANA"
+        },
+        {
+          "word": "6D",
+          "guess": "GOETHE"
+        },
+        {
+          "word": "8A",
+          "guess": "SYDNEY"
+        },
+        {
+          "word": "4D",
+          "guess": ""
+        },
+        {
+          "word": "6D",
+          "guess": ""
+        }
+      ],
+      "gave_up": false,
+      "words_solved": 6
+    }
+  ]
+}
